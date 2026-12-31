@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ydv.zero · Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400&family=Figtree:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="avatar"><span>0</span><img src="photos/avatar.jpg" alt="" onerror="this.remove()"></div>
+  <div>
+    <h1>ydv.zero</h1>
+    <p>Photography by Rupak · 10 posts</p>
+    <a class="follow" href="https://www.instagram.com/ydv.zero/" target="_blank" rel="noopener">Follow on Instagram</a>
+  </div>
+</header>
+<nav aria-label="Layout">
+  <button data-view="grid" aria-pressed="true">Grid</button>
+  <button data-view="wall" aria-pressed="false">Gallery wall</button>
+</nav>
+<main id="feed" class="grid"></main>
+<dialog id="box">
+  <button class="close" aria-label="Close">×</button>
+  <button class="prev" aria-label="Previous photo">‹</button>
+  <figure><img alt=""><figcaption></figcaption><div class="dots"></div></figure>
+  <button class="next" aria-label="Next photo">›</button>
+</dialog>
+<script src="posts.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
